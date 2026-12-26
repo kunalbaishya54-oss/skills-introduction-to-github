@@ -24,7 +24,12 @@ The following steps will guide you through the process of committing a change on
 4. In the **Enter file contents here** area, copy the following content to your file:
 
    ```
-   Welcome to my GitHub profile!
+   # My AI learning journey
+
+   I'm learning how to use AI to build:
+   - Websites
+   - Apps
+   - AI agents
    ```
 
    ![screenshot for adding the profile.md file](../images/add-profile-file.png)
